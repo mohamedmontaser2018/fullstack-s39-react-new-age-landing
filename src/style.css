@@ -1,0 +1,22 @@
+body { font-family: "Merriweather", serif; background-color: #f8f9fa; overflow-x: hidden; }
+.masthead { padding: 80px 0; background: linear-gradient(0deg, #ff6a00 0, #ee0979 100%); color: #fff; }
+.masthead h2 { font-size: 3rem; font-weight: 700; }
+.badge-btn { display: inline-block; background: #000; color: #fff; padding: 10px 18px; border-radius: 10px; text-decoration: none; margin-top: 10px; }
+.badge-btn:hover { color: #fff; background: #222; }
+.phone { width: 230px; height: 460px; border: 12px solid #222; border-radius: 36px; background: #fff; box-shadow: 0 20px 40px rgba(0,0,0,.3); }
+.phone-screen { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #ee0979; border-radius: 24px; background: linear-gradient(160deg, #fff, #ffe3ef); }
+.about { background: linear-gradient(90deg, #2937f0, #9f1ae2); color: #fff; padding: 80px 0; font-style: italic; }
+.device { margin-top: 40px; }
+.device .hart-icon { font-size: 40px; display: block; margin: 0 auto; color: #153a5a; }
+.device h2 { font-family: inherit; margin-top: 10px; margin-bottom: 16px; text-align: center; font-size: 1.4rem; }
+.device h5 { font-size: .95rem; color: #6c757d; }
+.age { padding: 80px 0; }
+.age h2 { font-size: 2.5rem; font-weight: 700; }
+.download {
+  background: url("https://images.unsplash.com/photo-1620207418302-439b387441b0?w=1600") center/cover;
+  height: 500px; align-items: center; display: flex; color: #fff;
+  filter: brightness(0.999); transition: all 1s ease-in-out;
+}
+.download:hover { filter: brightness(.8); cursor: pointer; }
+.download h3 { font-size: 3rem; font-weight: 700; text-shadow: 0 2px 10px rgba(0,0,0,.6); }
+.apped { background: linear-gradient(90deg, #2937f0, #9f1ae2); }
